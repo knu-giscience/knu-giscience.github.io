@@ -38,5 +38,8 @@
 @use "font-awesome/solid";
 @use "font-awesome/regular";
 
-// Grid & Ink design layer — keep last so it overrides the partials above
+// Grid & Ink design layer — overrides the partials above
 @use "grid_ink";
+
+// Lab style (single font, no small labels, dark navy) — keep last
+@use "lab_style";

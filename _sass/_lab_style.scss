@@ -1,0 +1,243 @@
+/*******************************************************************************
+ * 연구실 디자인 — Grid & Ink의 배치는 그대로 두고 글꼴·잔글씨·장식·색만 바꾼다.
+ * main.scss에서 맨 마지막에 불러온다. 글꼴은 Pretendard 하나, 크기는 43·24·17px,
+ * 굵기는 400·700, 색은 짙은 네이비(#0f1b3a)만 쓴다.
+ * 페이지 안 <style>보다 먼저 불러오므로 그쪽과 겹치는 값에는 !important가 필요하다.
+ ******************************************************************************/
+:root {
+  --global-theme-color: #0f1b3a;
+  --global-hover-color: #0f1b3a;
+  --global-text-color: #1f1f27;
+  --global-text-color-light: #1f1f27;
+  --gi-ink: #0f1b3a;
+  --gi-teal-bright: #fff;
+  --gi-sans: "Pretendard", "Noto Sans KR", -apple-system, sans-serif;
+  --gi-disp: var(--gi-sans);
+  --gi-mono: var(--gi-sans);
+}
+body {
+  background-image: none;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+em,
+i:not([class]) {
+  font-style: normal !important;
+}
+
+/* 크기 3가지(43·24·17), 굵기 2가지(400·700) */
+p,
+li,
+figcaption,
+footer,
+footer *,
+.nav-link,
+.author,
+.periodical,
+.title,
+.links a.btn,
+.contact-note,
+.post-description,
+.post-header .desc,
+.pillar p,
+.home-intro,
+.home-cta,
+.home-cta a,
+.member-card div,
+.proj .meta,
+.proj p,
+input {
+  font-size: 17px !important;
+  font-weight: 400;
+  line-height: 1.7;
+}
+h2,
+h3,
+h2.bibliography,
+.proj h3 {
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+}
+strong,
+b,
+.publications .title,
+.publications .title a,
+.nav-item.active .nav-link,
+.member-card .name,
+.home-cta a {
+  font-weight: 700 !important;
+}
+
+/* 잔글씨 */
+.navbar-brand::after {
+  content: none !important;
+}
+.vid-num,
+.pillar-num,
+.home-cta .arrow {
+  display: none !important;
+}
+.proj .meta .label {
+  display: block;
+  font-size: 0 !important;
+  line-height: 0;
+  margin: 0 !important;
+}
+#search-toggle .nav-link {
+  font-size: 0 !important;
+}
+#search-toggle .nav-link i {
+  font-size: 19px;
+}
+
+/* 머리줄 */
+.navbar {
+  border-bottom: 0;
+  opacity: 1;
+}
+.navbar .nav-link {
+  text-transform: capitalize;
+  letter-spacing: 0;
+  color: #fff !important;
+}
+.navbar .nav-item.active .nav-link {
+  box-shadow: inset 0 -2px 0 #fff;
+}
+.navbar-nav {
+  align-items: center;
+}
+
+/* 제목 장식 */
+.post-title::after {
+  content: none;
+}
+.post-title::first-letter,
+article > h2::first-letter {
+  text-transform: uppercase;
+}
+.post-description {
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--global-text-color);
+}
+h2 {
+  padding-left: 0 !important;
+  border-left: 0 !important;
+  color: var(--global-theme-color);
+}
+
+/* 카드: 색 막대와 떠오르는 효과 제거 */
+.pillar,
+.proj {
+  border-top: 1px solid var(--global-divider-color) !important;
+}
+.pillar:hover,
+.proj:hover,
+.member-card:hover,
+.publications ol.bibliography > li:hover {
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: var(--global-divider-color) !important;
+}
+.kr-news .proj {
+  border: 0;
+}
+.home-cta a {
+  border-radius: 6px !important;
+}
+
+/* 논문 */
+.publications h2.bibliography {
+  display: block;
+  background: none;
+  color: var(--global-theme-color);
+  padding: 0;
+  letter-spacing: 0;
+  text-align: left;
+  border-radius: 0;
+}
+.publications .periodical {
+  color: inherit;
+  display: inline;
+}
+.publications .links {
+  display: inline;
+}
+.publications ol.bibliography li .links a.btn {
+  display: inline;
+  vertical-align: baseline;
+  border: 0;
+  padding: 0;
+  margin: 0 0 0 8px;
+  color: var(--global-theme-color);
+  text-decoration: underline;
+}
+input[type="text"] {
+  border-radius: 6px;
+  border-color: #9a9aa6;
+}
+.member-card .note {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+/* 바닥글: 맨 아래로 내리고 읽히게 */
+footer.fixed-bottom {
+  position: static;
+  margin-top: 3rem;
+}
+footer.fixed-bottom .container {
+  color: var(--global-text-color);
+}
+footer.fixed-bottom a {
+  color: var(--global-theme-color);
+}
+body {
+  padding-bottom: 0;
+}
+.social .contact-icons {
+  font-size: 32px;
+}
+@media (max-width: 760px) {
+  .post-title {
+    font-size: 34px;
+  }
+}
+.navbar .nav-link {
+  font-weight: 400 !important;
+}
+.navbar .nav-item.active .nav-link {
+  font-weight: 700 !important;
+}
+.member-card .note {
+  font-style: normal !important;
+  margin: 0 !important;
+}
+.member-card .role,
+.member-card .note,
+.social .contact-note {
+  text-wrap: balance;
+}
+.proj h3 {
+  font-size: 17px !important;
+}
+a,
+span,
+div,
+label {
+  font-weight: inherit;
+}
+article p,
+.proj .meta,
+.home-intro,
+.post-header .desc {
+  line-height: 1.7 !important;
+}
+::selection {
+  background: rgba(15, 27, 58, 0.18);
+}
