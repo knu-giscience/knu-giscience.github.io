@@ -2,6 +2,7 @@
 layout: about
 title: about
 permalink: /
+description: 경북대학교 지리학과 이재현 교수 연구실(지리정보과학 및 공간빅데이터 연구실) 홈페이지입니다. 지리정보과학, 공간 빅데이터, 모빌리티의 융복합 연구를 통해 사람들이 어떻게 이동하고, 도시와 지역이 어떻게 변화하는지 연구합니다.
 lang: kr
 page_key: about
 subtitle: <em>Geography that listens to data, places, and people.</em>

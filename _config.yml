@@ -3,6 +3,7 @@
 # -----------------------------------------------------------------------------
 
 title: GIScience & Geospatial Big Data Lab # the website title (if blank, full name will be used instead)
+title_kr: 경북대학교 지리학과 이재현 교수 연구실 # 국문 페이지의 검색 결과·브라우저 탭 제목에 쓰임(화면에는 안 보임)
 first_name: Jae Hyun
 middle_name:
 last_name: Lee
