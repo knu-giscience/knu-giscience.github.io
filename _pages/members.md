@@ -1,7 +1,7 @@
 ---
 layout: page
 title: members
-permalink: /members/
+permalink: /en/members/
 description: People at the GIScience & Geospatial Big Data Lab.
 lang: en
 page_key: members

@@ -1,7 +1,7 @@
 ---
 layout: about
 title: about
-permalink: /kr/
+permalink: /
 lang: kr
 page_key: about
 subtitle: <em>Geography that listens to data, places, and people.</em>

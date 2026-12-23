@@ -1,7 +1,7 @@
 ---
 layout: page
 title: contact
-permalink: /kr/contact/
+permalink: /contact/
 description: How to reach us, and how to find our office.
 lang: kr
 page_key: contact

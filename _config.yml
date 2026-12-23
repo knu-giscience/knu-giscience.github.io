@@ -162,9 +162,10 @@ collections:
     output: true
   projects:
     output: true
+    permalink: /en/projects/:path/
   projects_kr:
     output: true
-    permalink: /kr/projects/:path/
+    permalink: /projects/:path/
   teachings:
     output: true
   news:
@@ -242,6 +243,11 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: ""
+      type: projects_kr
+    values:
+      lang: kr
 
 sass:
   style: compressed

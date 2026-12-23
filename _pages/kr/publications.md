@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /kr/publications/
+permalink: /publications/
 title: publications
 description: Publications by category, in reverse chronological order.
 lang: kr

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: contact
-permalink: /contact/
+permalink: /en/contact/
 description: How to reach us, and how to find our office.
 lang: en
 page_key: contact

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: news
-permalink: /kr/news/
+permalink: /news/
 description: Lab news and updates.
 lang: kr
 page_key: news

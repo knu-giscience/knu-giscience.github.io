@@ -58,8 +58,10 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
+      {% assign publications_url = '/en/publications/' %}
+      {% if page.lang == 'kr' %}{% assign publications_url = '/publications/' %}{% endif %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ publications_url | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}

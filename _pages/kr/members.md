@@ -1,7 +1,7 @@
 ---
 layout: page
 title: members
-permalink: /kr/members/
+permalink: /members/
 description: People at the GIScience & Geospatial Big Data Lab.
 lang: kr
 page_key: members

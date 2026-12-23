@@ -1,7 +1,7 @@
 ---
 layout: about
 title: about
-permalink: /
+permalink: /en/
 lang: en
 page_key: about
 subtitle: <em>Geography that listens to data, places, and people.</em>
@@ -308,8 +308,8 @@ latest_posts:
 </script>
 
 <div class="home-cta">
-  <a href="{{ '/members/' | relative_url }}"><span class="arrow">→</span>Meet the team</a>
-  <a href="{{ '/publications/' | relative_url }}"><span class="arrow">→</span>Read our publications</a>
-  <a href="{{ '/projects/' | relative_url }}"><span class="arrow">→</span>Ongoing projects</a>
-  <a href="{{ '/contact/' | relative_url }}"><span class="arrow">→</span>Get in touch</a>
+  <a href="{{ '/en/members/' | relative_url }}"><span class="arrow">→</span>Meet the team</a>
+  <a href="{{ '/en/publications/' | relative_url }}"><span class="arrow">→</span>Read our publications</a>
+  <a href="{{ '/en/projects/' | relative_url }}"><span class="arrow">→</span>Ongoing projects</a>
+  <a href="{{ '/en/contact/' | relative_url }}"><span class="arrow">→</span>Get in touch</a>
 </div>

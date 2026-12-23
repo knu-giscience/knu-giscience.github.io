@@ -1,7 +1,7 @@
 ---
 layout: page
 title: projects
-permalink: /kr/projects/
+permalink: /projects/
 description: Funded research projects.
 lang: kr
 page_key: projects

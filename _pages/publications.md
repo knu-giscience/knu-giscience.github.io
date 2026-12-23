@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /publications/
+permalink: /en/publications/
 title: publications
 description: Publications by category, in reverse chronological order.
 lang: en
