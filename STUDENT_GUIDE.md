@@ -4,7 +4,7 @@
 방법을 설명합니다. **GitHub, 마크다운, BibTeX를 몰라도 됩니다.** 폼만
 채우면 됩니다.
 
-- 영문 홈페이지: <https://knu-giscience.github.io/>
+- 영문 홈페이지: <https://giscience.knu.ac.kr/>
 - 한국어 홈페이지(기존 Weebly, 별도 운영): <https://knugis.weebly.com/>
   영문 사이트 우상단 "한국어" 버튼이 Weebly로 이어집니다.
 
