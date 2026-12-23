@@ -14,21 +14,14 @@ ninja.data = [{
           description: "People at the GIScience &amp; Geospatial Big Data Lab.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/kr/members/";
+            window.location.href = "/members/";
           },
         },{id: "nav-members",
           title: "members",
           description: "People at the GIScience &amp; Geospatial Big Data Lab.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/members/";
-          },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "Publications by category, in reverse chronological order.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/kr/publications/";
+            window.location.href = "/en/members/";
           },
         },{id: "nav-publications",
           title: "publications",
@@ -37,12 +30,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "Funded research projects.",
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Publications by category, in reverse chronological order.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/kr/projects/";
+            window.location.href = "/en/publications/";
           },
         },{id: "nav-projects",
           title: "projects",
@@ -51,19 +44,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Funded research projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/en/projects/";
+          },
         },{id: "nav-news",
           title: "news",
           description: "Lab news and updates.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/kr/news/";
-          },
-        },{id: "nav-contact",
-          title: "contact",
-          description: "How to reach us, and how to find our office.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/kr/contact/";
+            window.location.href = "/news/";
           },
         },{id: "nav-contact",
           title: "contact",
@@ -71,6 +64,13 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/contact/";
+          },
+        },{id: "nav-contact",
+          title: "contact",
+          description: "How to reach us, and how to find our office.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/en/contact/";
           },
         },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
@@ -383,242 +383,242 @@ ninja.data = [{
           title: 'Overseas AV-based Mobility Services for Disabled Users',
           description: "Case studies of overseas autonomous-vehicle-based mobility services for disabled, elderly, and underserved users.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2021-av-mobility-disabled/";
+              window.location.href = "/en/projects/2021-av-mobility-disabled/";
             },},{id: "projects-activity-data-based-infectious-disease-exposure-analysis",
           title: 'Activity-Data-based Infectious-Disease Exposure Analysis',
           description: "Spatio-temporal methodology to assess potential exposure to infectious diseases from personal activity data.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2021-infection-exposure/";
+              window.location.href = "/en/projects/2021-infection-exposure/";
             },},{id: "projects-smartphone-activity-distancing-policy-behavioral-typology",
           title: 'Smartphone Activity — Distancing Policy Behavioral Typology',
           description: "Time-series analysis of activity ranges and typology of behavioral responses to social-distancing policies.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2022-distancing-typology/";
+              window.location.href = "/en/projects/2022-distancing-typology/";
             },},{id: "projects-regional-economic-impact-of-dongdaegu-multimodal-hub",
           title: 'Regional Economic Impact of Dongdaegu Multimodal Hub',
           description: "Land-use and traffic-volume changes following the opening of the Dongdaegu multimodal transit centre.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2022-dongdaegu-impact/";
+              window.location.href = "/en/projects/2022-dongdaegu-impact/";
             },},{id: "projects-mid-to-long-term-mobility-pattern-change-with-participatory-geographic-information",
           title: 'Mid- to Long-Term Mobility Pattern Change with Participatory Geographic Information',
           description: "NRF-funded multi-year study using participatory GI to track long-term shifts in mobility behavior.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2022-participatory-gis/";
+              window.location.href = "/en/projects/2022-participatory-gis/";
             },},{id: "projects-5th-national-rail-network-plan-expected-impacts",
           title: '5th National Rail Network Plan — Expected Impacts',
           description: "Estimating expected impacts of new rail-network projects proposed under the 5th National Rail Network Plan.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2022-rail-network/";
+              window.location.href = "/en/projects/2022-rail-network/";
             },},{id: "projects-sejong-mobility-big-data-literature-review",
           title: 'Sejong Mobility Big Data — Literature Review',
           description: "Literature review of mobility patterns by demographic and occupational segment for Sejong&#39;s mobility big data initiative.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2022-sejong-mobility/";
+              window.location.href = "/en/projects/2022-sejong-mobility/";
             },},{id: "projects-spatial-analysis-for-daegu-line-1-yeongcheon-extension",
           title: 'Spatial Analysis for Daegu Line 1 Yeongcheon Extension',
           description: "Spatial analysis supporting policy evaluation of the Daegu Metro Line 1 extension to Yeongcheon.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-daegu-line1/";
+              window.location.href = "/en/projects/2023-daegu-line1/";
             },},{id: "projects-smartphone-activity-data-social-distancing-policy-impact",
           title: 'Smartphone Activity Data — Social-Distancing Policy Impact',
           description: "Urban-spatial typology of Daegu Metropolitan City and analysis of the behavioral effects of social-distancing policies.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-distancing-policy/";
+              window.location.href = "/en/projects/2023-distancing-policy/";
             },},{id: "projects-activity-travel-choice-behavior-of-the-elderly",
           title: 'Activity-Travel Choice Behavior of the Elderly',
           description: "Vitality typology of older adults and policy implications for urban and transportation planning in a super-aged society.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-elderly-activity/";
+              window.location.href = "/en/projects/2023-elderly-activity/";
             },},{id: "projects-future-tasks-for-land-infrastructure-and-transport",
           title: 'Future Tasks for Land, Infrastructure and Transport',
           description: "National &#39;life-zone&#39; analysis using big data and review of climate adaptation strategies for transportation and land use.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-future-tasks/";
+              window.location.href = "/en/projects/2023-future-tasks/";
             },},{id: "projects-grid-level-ev-charging-infrastructure-siting",
           title: 'Grid-level EV Charging Infrastructure Siting',
           description: "Typology of EV-user activity-travel-charging behavior and grid-level estimation of charging demand.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-grid-charging/";
+              window.location.href = "/en/projects/2023-grid-charging/";
             },},{id: "projects-national-mobility-analysis-using-mobile-combined-data",
           title: 'National Mobility Analysis using Mobile Combined Data',
           description: "Population-scale mobility analysis based on combined mobile-network and supplementary data.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-mobile-mobility/";
+              window.location.href = "/en/projects/2023-mobile-mobility/";
             },},{id: "projects-inter-city-psychological-distance-exploratory-analysis",
           title: 'Inter-City Psychological Distance — Exploratory Analysis',
           description: "Survey-based analysis and visualization of psychological distance between 25 major Korean cities.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-psychological-distance/";
+              window.location.href = "/en/projects/2023-psychological-distance/";
             },},{id: "projects-truck-travel-patterns-and-ev-charging-infrastructure-siting",
           title: 'Truck Travel Patterns and EV Charging Infrastructure Siting',
           description: "Freight-vehicle travel pattern analysis using DTG data and identification of suitable charging-infrastructure sites.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2023-truck-charging/";
+              window.location.href = "/en/projects/2023-truck-charging/";
             },},{id: "projects-spatial-strategy-for-carbon-neutral-energy-sector",
           title: 'Spatial Strategy for Carbon-Neutral Energy Sector',
           description: "Selecting feasible solar-power-generation areas and assessing rooftop and ground installation potential.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2024-carbon-energy/";
+              window.location.href = "/en/projects/2024-carbon-energy/";
             },},{id: "projects-global-opening-strategy-for-daegu-gyeongju-pohang-quot-daegyeongpo-quot",
           title: 'Global-Opening Strategy for Daegu–Gyeongju–Pohang (&amp;quot;Daegyeongpo&amp;quot;)',
           description: "Regional development strategy for the Daegu–Gyeongju–Pohang corridor, including Pohang Port logistics and the Arctic shipping route.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2024-daegyeongpo/";
+              window.location.href = "/en/projects/2024-daegyeongpo/";
             },},{id: "projects-academic-discipline-classification-reform",
           title: 'Academic Discipline Classification Reform',
           description: "Survey of academic-classification systems and reform directions for Korea&#39;s standard discipline classification.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2024-discipline-classification/";
+              window.location.href = "/en/projects/2024-discipline-classification/";
             },},{id: "projects-national-highway-network-gis-policy-impact-2024",
           title: 'National Highway Network — GIS Policy Impact (2024)',
           description: "GIS analysis of road-network change effects on service level, facility linkage, and accessibility.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2024-highway-policy-gis/";
+              window.location.href = "/en/projects/2024-highway-policy-gis/";
             },},{id: "projects-carbon-neutral-priority-zone-integrated-scenario-analysis",
           title: 'Carbon-Neutral Priority-Zone Integrated Scenario Analysis',
           description: "Integrated scenarios that match spatial-typology priority zones with carbon-mitigation measures applicable to urban space.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2025-carbon-neutral/";
+              window.location.href = "/en/projects/2025-carbon-neutral/";
             },},{id: "projects-multi-dimensional-mobility-index-mapping",
           title: 'Multi-Dimensional Mobility Index Mapping',
           description: "Spatial Multi-Dimensional Mobility Index (sMDMI) and nationwide maps of mobility patterns for policy use.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2025-mdmi-mapping/";
+              window.location.href = "/en/projects/2025-mdmi-mapping/";
             },},{id: "projects-network-analysis-and-database-for-mobility-assessment",
           title: 'Network Analysis and Database for Mobility Assessment',
           description: "Grid-level connectivity and public-transport network analysis to support a national mobility-assessment framework.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2025-mobility-network/";
+              window.location.href = "/en/projects/2025-mobility-network/";
             },},{id: "projects-national-highway-network-gis-policy-impact-analysis",
           title: 'National Highway Network — GIS Policy Impact Analysis',
           description: "Building a unified road GIS-DB and quantifying how new construction reshapes accessibility and service levels.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2025-national-highway-gis/";
+              window.location.href = "/en/projects/2025-national-highway-gis/";
             },},{id: "projects-road-network-monitoring-indicator-db-statistical-amp-gis-analysis-and-indicator-methodology",
           title: 'Road Network Monitoring Indicator DB — Statistical &amp;amp; GIS Analysis and Indicator Methodology...',
           description: "Statistical and GIS analysis, indicator definitions, and calculation methodology for the road-network monitoring indicator database, under the National Road Monitoring System program.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2026-road-monitoring-db/";
+              window.location.href = "/en/projects/2026-road-monitoring-db/";
             },},{id: "projects_kr-국외-자율주행기반-교통약자-이동지원-서비스-실증-사례조사",
           title: '국외 자율주행기반 교통약자 이동지원 서비스 실증 사례조사',
           description: "국외 장애인, 고령자, 교통소외지역 거주자 대상 이동지원 서비스 운영, 개발 및 실증사례 조사를 진행함",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2021-av-mobility-disabled/";
+              window.location.href = "/projects/2021-av-mobility-disabled/";
             },},{id: "projects_kr-개인-활동-데이터-기반-감염병-노출-가능성-분석-방법론-개발",
           title: '개인 활동 데이터 기반 감염병 노출 가능성 분석 방법론 개발',
           description: "개인 활동 데이터에 대한 시공간적 분석 및 활동발생 장소 특성에 대한 공간 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2021-infection-exposure/";
+              window.location.href = "/projects/2021-infection-exposure/";
             },},{id: "projects_kr-스마트폰-개인-활동-데이터에-기반한-거리두기정책-영향-분석",
           title: '스마트폰 개인 활동 데이터에 기반한 거리두기정책 영향 분석',
           description: "스마트폰으로 수집한 개인 활동 데이터에 기반하여 활동영역의 시계열적 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2022-distancing-typology/";
+              window.location.href = "/projects/2022-distancing-typology/";
             },},{id: "projects_kr-교통거점시설의-지역경제-활성화-효과-분석-동대구역-복합환승센터를-대상으로",
           title: '교통거점시설의 지역경제 활성화 효과 분석-동대구역 복합환승센터를 대상으로',
           description: "복합환승센터 개발에 따른 동대구역 주변 지역 토지이용 패턴의 변화 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2022-dongdaegu-impact/";
+              window.location.href = "/projects/2022-dongdaegu-impact/";
             },},{id: "projects_kr-참여형-지리정보를-활용한-중장기-모빌리티-패턴-변화에-대한-연구",
           title: '참여형 지리정보를 활용한 중장기 모빌리티 패턴 변화에 대한 연구',
           description: "한국연구재단의 지원으로 장기간 진행되는 연구이며, 참여형 지리정보를 활용하여 다개년 종단적 관점에서 개인의 모빌리티 패턴이 어떻게 변화하는지 확인",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2022-participatory-gis/";
+              window.location.href = "/projects/2022-participatory-gis/";
             },},{id: "projects_kr-제5차-국가철도망-구축계획-수립에-따른-지자체-신규사업-건의를-위한-기대효과-추정",
           title: '제5차 국가철도망 구축계획 수립에 따른 지자체 신규사업 건의를 위한 기대효과 추정',
           description: "경상북도 내 신규 철도망 도입 시 예상 기대효과를 국가교통체계 개선, 지역발전효과, 교통생활여건 개선, 환경성 및 안전성 등의 네 가지 항목으로 구분하여 추정 및 예측",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2022-rail-network/";
+              window.location.href = "/projects/2022-rail-network/";
             },},{id: "projects_kr-세종시-모빌리티-빅데이터-활용을-위한-관련-연구-및-문헌조사",
           title: '세종시 모빌리티 빅데이터 활용을 위한 관련 연구 및 문헌조사',
           description: "세종시 모빌리티 빅데이터 구축 사업을 지원하기 위한 인구통계학적 및 직업적 세부 집단별 모빌리티 패턴에 관한 문헌 고찰",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2022-sejong-mobility/";
+              window.location.href = "/projects/2022-sejong-mobility/";
             },},{id: "projects_kr-대구-1호선-영천-연장-사업-정책성-평가-지원을-위한-공간분석",
           title: '대구 1호선 영천 연장 사업 정책성 평가 지원을 위한 공간분석',
           description: "대구광역시 도시철도 1호선 영천 연장 사업 시행 및 개통에 따른 영천 지역의 관광 산업 활성화 가능성 검토",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-daegu-line1/";
+              window.location.href = "/projects/2023-daegu-line1/";
             },},{id: "projects_kr-스마트폰-개인-활동-데이터에-기반한-거리두기-정책-영향-분석",
           title: '스마트폰 개인 활동 데이터에 기반한 거리두기 정책 영향 분석',
           description: "대구광역시의 도시 공간 특성을 규명하기 위해 격자 체계를 활용하여 격자가 가진 인구·상권·토지·건축물 특성을 기반으로 유형화",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-distancing-policy/";
+              window.location.href = "/projects/2023-distancing-policy/";
             },},{id: "projects_kr-고령자의-활동-통행-선택행태-분석",
           title: '고령자의 활동·통행 선택행태 분석',
           description: "고령자의 활동 횟수, 시간, 반경 등의 요소를 통 고령자의 활력 정도 유형화 및 고령자 활력 유형에 영향을 미치는 요인 파악",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-elderly-activity/";
+              window.location.href = "/projects/2023-elderly-activity/";
             },},{id: "projects_kr-국토교통-분야-미래-대응-과제-연구",
           title: '국토교통 분야 미래 대응 과제 연구',
           description: "실제 생활과 활동에 기반한 일상적 통행패턴의 공간적 범위 파악 및 행정경계를 초월하는 실증적인 생활권 도출",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-future-tasks/";
+              window.location.href = "/projects/2023-future-tasks/";
             },},{id: "projects_kr-이용행태를-고려한-격자단위전기차-충전인프라-입지-분석",
           title: '이용행태를 고려한 격자단위전기차 충전인프라 입지 분석',
           description: "전기차 이용자들의 활동-통행-충전행태 유형화 및 건축물별/장소별 충전 특성과 미래 교통수요를 고려한 격자단위 충전수요 추정",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-grid-charging/";
+              window.location.href = "/projects/2023-grid-charging/";
             },},{id: "projects_kr-모바일-결합정보를-활용한-국민-모빌리티-분석",
           title: '모바일 결합정보를 활용한 국민 모빌리티 분석',
           description: "모바일 네트워크 데이터와 부가 데이터셋 결합에 기반한 인구 규모의 모빌리티 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-mobile-mobility/";
+              window.location.href = "/projects/2023-mobile-mobility/";
             },},{id: "projects_kr-도시-간-심리거리에-대한-탐색적-분석",
           title: '도시 간 심리거리에 대한 탐색적 분석',
           description: "전국 25개 도시, 300개 도시 쌍의 심리거리 설문조사 데이터를 활용하여 도시 간 심리거리 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-psychological-distance/";
+              window.location.href = "/projects/2023-psychological-distance/";
             },},{id: "projects_kr-화물자동차-통행-특성-및-충전인프라-적정입지-분석",
           title: '화물자동차 통행 특성 및 충전인프라 적정입지 분석',
           description: "화물차 DTG 데이터를 활용한 화물차의 통행 특성 및 화물차 정차 구간과 공간 질의 조건을 활용한 충전인프라 적정 입지 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2023-truck-charging/";
+              window.location.href = "/projects/2023-truck-charging/";
             },},{id: "projects_kr-공간단위-탄소중립을-위한-에너지-부분의-공간전략-연구",
           title: '공간단위 탄소중립을 위한 에너지 부분의 공간전략 연구',
           description: "건물 옥상 및 지상 면적을 활용한 태양광 패널 설치 가능 면적 평가를 통해 실제 태양광 발전 설비가 도입될 수 있는 공간적 기반 마련",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2024-carbon-energy/";
+              window.location.href = "/projects/2024-carbon-energy/";
             },},{id: "projects_kr-대구경북의-39-대경포-39-글로벌-개방-지역발전전략-연구",
           title: '대구경북의 &amp;#39;대경포&amp;#39; 글로벌 개방 지역발전전략 연구',
           description: "포항항 물류 및 북극항로를 포함한 대구-경주-포항 축(Corridor)의 지역 발전 전략",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2024-daegyeongpo/";
+              window.location.href = "/projects/2024-daegyeongpo/";
             },},{id: "projects_kr-국내-부처별-학문분류체계-현황-조사-및-학문분류간-통합적-합리적-운영-방향-연구",
           title: '국내 부처별 학문분류체계 현황 조사 및 학문분류간 통합적·합리적 운영 방향 연구',
           description: "한국의 표준 학문분류체계에 대한 실태 조시 및 개선 방향에 대한 검토",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2024-discipline-classification/";
+              window.location.href = "/projects/2024-discipline-classification/";
             },},{id: "projects_kr-국가간선도로망-구축에-따른-정책효과-gis-분석",
           title: '국가간선도로망 구축에 따른 정책효과 GIS 분석',
           description: "2023년 기준 고속국도, 일반국도, 국가지원지방도의 기초 GIS-DB 구축 및 시설 데이터 갱신을 통한 도로 건설 효과 및 성과 지표 산출",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2024-highway-policy-gis/";
+              window.location.href = "/projects/2024-highway-policy-gis/";
             },},{id: "projects_kr-탄소중립-공간-유형별-우선구역-통합-시나리오-분석-및-실행전략-연구",
           title: '탄소중립 공간 유형별 우선구역 통합 시나리오 분석 및 실행전략 연구',
           description: "탄소중립 달성을 위해 지자체가 주도하여 도시공간 내 탄소중립 감축수단을 적용할 수 있도록 통합적 공간계획 모형 및 시나리오 제시",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2025-carbon-neutral/";
+              window.location.href = "/projects/2025-carbon-neutral/";
             },},{id: "projects_kr-지역별-공간다차원-모빌리티-지도-분석-용역",
           title: '지역별 공간다차원 모빌리티 지도 분석 용역',
           description: "공간 다차원 모빌리티 지표(sMDMI, spatial Multi-Dimensional Mobility Indicators) 개발 및 개인단위 모빌리티 유형 도출 및 유형별 특성 분석",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2025-mdmi-mapping/";
+              window.location.href = "/projects/2025-mdmi-mapping/";
             },},{id: "projects_kr-이동성-평가를-위한-네트워크-분석-및-db구축",
           title: '이동성 평가를 위한 네트워크 분석 및 DB구축',
           description: "전국 500m 격자 단위 대중교통 이동성 분석 및 데이터베이스 구축",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2025-mobility-network/";
+              window.location.href = "/projects/2025-mobility-network/";
             },},{id: "projects_kr-국가간선도로망-구축에-따른-정책효과-gis-분석",
           title: '국가간선도로망 구축에 따른 정책효과 GIS 분석',
           description: "2024년 기준 고속국도, 일반국도, 국가지원지방도의 기초 GIS-DB 구축 및 시설 데이터 갱신을 통한 도로 건설 효과 및 성과 지표 산출",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2025-national-highway-gis/";
+              window.location.href = "/projects/2025-national-highway-gis/";
             },},{id: "projects_kr-도로망-모니터링-지표-db-구축을-위한-통계-및-gis-분석-지표-정의-및-산출-방법론-연구",
           title: '도로망 모니터링 지표 DB 구축을 위한 통계 및 GIS 분석, 지표 정의 및...',
           description: "「국가 도로 모니터링 체계 구축 사업」의 일환으로 도로망 모니터링 지표 DB 구축을 위한 통계 분석, GIS 분석, 지표 정의 및 산출 방법론 연구를 수행함",
           section: "Projects_kr",handler: () => {
-              window.location.href = "/kr/projects/2026-road-monitoring-db/";
+              window.location.href = "/projects/2026-road-monitoring-db/";
             },},{
         id: 'social-orcid',
         title: 'ORCID',
