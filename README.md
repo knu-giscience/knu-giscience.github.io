@@ -3,7 +3,7 @@
 Source code for the website of the **GIScience & Geospatial Big Data Lab**,
 Department of Geography, Kyungpook National University.
 
-🌐 **Live site**: <https://knu-giscience.github.io/>
+🌐 **Live site**: <https://giscience.knu.ac.kr/>
 
 Built with [Jekyll](https://jekyllrb.com/) using a customized version of the
 [al-folio](https://github.com/alshedivat/al-folio) theme.
